@@ -39,9 +39,9 @@
           <h2>Email Support</h2>
           <p>
             Get in touch with our support team via email. We typically respond
-            within 24 business hours.
+            within 48 business hours.
           </p>
-          <a href="mailto:support@contentguardian.app" class="contact-link"
+          <a href="mailto:phillip@digiwha.co.nz" class="contact-link"
             >Send Email</a
           >
         </div>
@@ -56,56 +56,7 @@
           <a href="#faq" class="contact-link">View FAQ</a>
         </div>
 
-        <div class="support-card">
-          <div class="card-icon">🐛</div>
-          <h2>Report a Bug</h2>
-          <p>
-            Found an issue? Report bugs directly to our development team for
-            quick resolution.
-          </p>
-          <a href="mailto:bugs@contentguardian.app" class="contact-link"
-            >Report Bug</a
-          >
-        </div>
-
-        <div class="support-card">
-          <div class="card-icon">💡</div>
-          <h2>Feature Requests</h2>
-          <p>
-            Have an idea to improve Content Guardian? We'd love to hear your
-            suggestions!
-          </p>
-          <a href="mailto:features@contentguardian.app" class="contact-link"
-            >Suggest Feature</a
-          >
-        </div>
-
-        <div class="support-card">
-          <div class="card-icon">🏪</div>
-          <h2>Shopify Support</h2>
-          <p>
-            For app installation issues, check Shopify's official app support
-            documentation.
-          </p>
-          <a
-            href="https://help.shopify.com/"
-            class="contact-link"
-            target="_blank"
-            >Visit Shopify Help</a
-          >
-        </div>
-
-        <div class="support-card">
-          <div class="card-icon">⚙️</div>
-          <h2>Configuration Help</h2>
-          <p>
-            Need help configuring the app? Check out our setup guide and best
-            practices.
-          </p>
-          <a href="mailto:help@contentguardian.app" class="contact-link"
-            >Get Help</a
-          >
-        </div>
+      
       </div>
 
       <!-- FAQ Section -->
@@ -218,39 +169,13 @@
       <!-- Contact Form -->
       <section class="contact-form-section">
         <h2>Still Need Help?</h2>
-        <div class="form-wrapper">
-          <div class="form-message" id="formMessage"></div>
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" required />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" required />
-            </div>
-
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" required />
-            </div>
-
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required></textarea>
-            </div>
-
-            <button type="submit" class="submit-btn">Send Message</button>
-          </form>
-        </div>
       </section>
     </div>
 
     <!-- Footer -->
     <footer>
       <p>
-        &copy; 2024 Content Guardian. Protect your store's intellectual
+        &copy; 2026 Content Guardian. Protect your store's intellectual
         property.
       </p>
       <p>
@@ -259,50 +184,5 @@
         <a href="support.html">Support</a>
       </p>
     </footer>
-
-    <script>
-      // Handle FAQ toggles
-      document.querySelectorAll(".faq-question").forEach((question) => {
-        question.addEventListener("click", () => {
-          const answer = question.nextElementSibling;
-          const isVisible = answer.style.display === "block";
-
-          // Close all other FAQs
-          document.querySelectorAll(".faq-answer").forEach((a) => {
-            a.style.display = "none";
-          });
-          document.querySelectorAll(".faq-question span").forEach((span) => {
-            span.textContent = "+";
-          });
-
-          // Toggle current FAQ
-          if (!isVisible) {
-            answer.style.display = "block";
-            question.querySelector("span").textContent = "−";
-          }
-        });
-      });
-
-      // Handle contact form submission
-      document.getElementById("contactForm").addEventListener("submit", (e) => {
-        e.preventDefault();
-
-        const formMessage = document.getElementById("formMessage");
-        const form = document.getElementById("contactForm");
-
-        // Simulate form submission
-        formMessage.className = "form-message success";
-        formMessage.textContent =
-          "✓ Thank you for your message! We'll get back to you within 24 hours.";
-
-        // Reset form
-        form.reset();
-
-        // Hide message after 5 seconds
-        setTimeout(() => {
-          formMessage.style.display = "none";
-        }, 5000);
-      });
-    </script>
   </body>
 </html>
