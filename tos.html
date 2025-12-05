@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service - Content Guardian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: rgb(38, 73, 119);
+        --primary-light: rgb(70, 105, 150);
+        --primary-dark: rgb(25, 50, 85);
+        --secondary: rgb(76, 175, 80);
+        --secondary-light: rgb(129, 199, 132);
+        --accent: rgb(103, 58, 183);
+        --accent-light: rgb(171, 144, 226);
+        --text-primary: rgb(20, 20, 25);
+        --text-secondary: rgb(110, 115, 125);
+        --border: rgb(235, 238, 245);
+        --bg: rgb(255, 255, 255);
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--text-primary);
+        line-height: 1.8;
+      }
+
+      /* Navigation */
+      nav {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        padding: 1.5rem 3rem;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.85);
+        border-bottom: 1px solid var(--border);
+        z-index: 1000;
+      }
+
+      .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--primary);
+        letter-spacing: -0.5px;
+        text-decoration: none;
+      }
+
+      .logo:hover {
+        opacity: 0.8;
+      }
+
+      .back-link {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      .back-link:hover {
+        color: var(--primary-dark);
+      }
+
+      /* Main Content */
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 3rem;
+      }
+
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.4rem;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.5px;
+      }
+
+      .last-updated {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        color: var(--primary);
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
+        letter-spacing: -0.5px;
+      }
+
+      h3 {
+        font-size: 1.2rem;
+        color: var(--primary-dark);
+        margin-top: 1.5rem;
+        margin-bottom: 0.8rem;
+        font-weight: 600;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        color: var(--text-secondary);
+      }
+
+      ul,
+      ol {
+        margin-bottom: 1.5rem;
+        margin-left: 1.5rem;
+        color: var(--text-secondary);
+      }
+
+      li {
+        margin-bottom: 0.5rem;
+        line-height: 1.8;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      a:hover {
+        color: var(--primary-dark);
+      }
+
+      .highlight {
+        background: rgba(38, 73, 119, 0.05);
+        padding: 1.5rem;
+        border-left: 4px solid var(--secondary);
+        border-radius: 4px;
+        margin: 1.5rem 0;
+      }
+
+      /* Footer */
+      footer {
+        padding: 3rem;
+        background: var(--text-primary);
+        color: white;
+        text-align: center;
+        margin-top: 4rem;
+      }
+
+      footer p {
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        opacity: 0.8;
+        color: white;
+      }
+
+      footer a {
+        color: var(--secondary-light);
+        transition: color 0.3s ease;
+      }
+
+      footer a:hover {
+        color: var(--secondary);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        nav {
+          padding: 1rem 1.5rem;
+        }
+
+        .container {
+          padding: 2rem 1.5rem;
+        }
+
+        h1 {
+          font-size: 1.8rem;
+        }
+
+        h2 {
+          font-size: 1.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <div class="logo">
+          <img src="assets/images/cg-logo-03.jpg" alt="Content Guardian Logo" />
+        </div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <h1>Terms of Service</h1>
+      <div class="last-updated">Last updated: December 2024</div>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By installing and using Content Guardian ("App," "Service," or "We"),
+        you agree to be bound by these Terms of Service. If you do not agree
+        with any part of these terms, please do not use the App.
+      </p>
+
+      <h2>2. Description of Service</h2>
+      <p>
+        Content Guardian is a Shopify app extension that provides content
+        protection features including:
+      </p>
+      <ul>
+        <li>Right-click context menu disabling</li>
+        <li>Text selection prevention</li>
+        <li>Image drag-and-drop blocking</li>
+        <li>Keyboard shortcut blocking</li>
+        <li>Developer tools access restrictions</li>
+      </ul>
+      <p>
+        These features are designed to help protect your store's intellectual
+        property and content from unauthorized copying or theft.
+      </p>
+
+      <h2>3. Eligibility</h2>
+      <p>You must:</p>
+      <ul>
+        <li>Be at least 18 years old</li>
+        <li>Have a valid Shopify store</li>
+        <li>Comply with Shopify's terms of service</li>
+        <li>Not use the App for any illegal or unauthorized purposes</li>
+      </ul>
+
+      <h2>4. License Grant</h2>
+      <p>
+        We grant you a limited, non-exclusive, non-transferable license to use
+        Content Guardian for your Shopify store. This license is revoked
+        immediately upon termination of your account or these terms.
+      </p>
+
+      <h2>5. User Responsibilities</h2>
+      <p>You agree to:</p>
+      <ul>
+        <li>
+          Use the App only for lawful purposes and in compliance with these
+          terms
+        </li>
+        <li>
+          Not attempt to reverse engineer, decompile, or discover the source
+          code
+        </li>
+        <li>Not remove or alter any proprietary notices or labels</li>
+        <li>Not use the App to harm, harass, or violate anyone's rights</li>
+        <li>
+          Not use the App in any manner that could damage or disable the service
+        </li>
+        <li>
+          Maintain the confidentiality of your Shopify account credentials
+        </li>
+      </ul>
+
+      <h2>6. Intellectual Property Rights</h2>
+      <p>
+        Content Guardian and all its content, features, and functionality are
+        owned by us or our content suppliers and are protected by international
+        copyright and intellectual property laws. Your use of the App does not
+        grant you ownership of any intellectual property rights.
+      </p>
+
+      <h2>7. Limitation of Liability</h2>
+      <p>TO THE FULLEST EXTENT PERMITTED BY LAW:</p>
+      <ul>
+        <li>The App is provided "as is" without warranties of any kind</li>
+        <li>
+          We are not liable for any indirect, incidental, special, or
+          consequential damages
+        </li>
+        <li>
+          We are not responsible for data loss, business interruption, or lost
+          profits
+        </li>
+        <li>
+          Our total liability shall not exceed the amount you paid for the App
+          in the past 12 months
+        </li>
+      </ul>
+
+      <h2>8. Disclaimer of Warranties</h2>
+      <p>We make no warranty that:</p>
+      <ul>
+        <li>The App will meet your requirements</li>
+        <li>The App will be uninterrupted or error-free</li>
+        <li>
+          The App will provide complete protection against all forms of content
+          theft
+        </li>
+        <li>Defects will be corrected</li>
+      </ul>
+
+      <h2>9. Acceptable Use Policy</h2>
+      <p>You may not use Content Guardian to:</p>
+      <ul>
+        <li>Violate any applicable laws or regulations</li>
+        <li>Infringe on intellectual property rights of others</li>
+        <li>Harass, threaten, or abuse anyone</li>
+        <li>Spam, phish, or commit fraud</li>
+        <li>Interfere with the App's operation or security</li>
+        <li>Circumvent Shopify's terms of service</li>
+      </ul>
+
+      <h2>10. Content Protection Limitations</h2>
+      <p>Please understand that:</p>
+      <ul>
+        <li>Content Guardian provides client-side protection only</li>
+        <li>No protection is 100% foolproof or unbreakable</li>
+        <li>Determined users may find ways to circumvent protections</li>
+        <li>We are not liable for content accessed despite protections</li>
+        <li>Server-side security remains your responsibility</li>
+      </ul>
+
+      <h2>11. Termination</h2>
+      <p>
+        We may suspend or terminate your access to Content Guardian immediately
+        if you:
+      </p>
+      <ul>
+        <li>Violate these terms</li>
+        <li>Engage in illegal activity</li>
+        <li>Fail to pay any applicable fees</li>
+        <li>Abuse the App or its resources</li>
+      </ul>
+      <p>Upon termination, all protections provided by the App will cease.</p>
+
+      <h2>12. Indemnification</h2>
+      <p>
+        You agree to indemnify and hold harmless Content Guardian from any
+        claims, damages, or costs arising from your use of the App, your
+        violation of these terms, or your violation of any third-party rights.
+      </p>
+
+      <h2>13. Third-Party Services</h2>
+      <p>
+        Content Guardian operates through Shopify's infrastructure. Your use of
+        the App is also governed by Shopify's Terms of Service. We are not
+        responsible for Shopify's services or any issues resulting from
+        Shopify's infrastructure.
+      </p>
+
+      <h2>14. Payment Terms</h2>
+      <p>If Content Guardian has a subscription fee:</p>
+      <ul>
+        <li>Charges will be billed according to the plan you select</li>
+        <li>Billing will occur on a recurring basis unless you cancel</li>
+        <li>You authorize us to charge your payment method automatically</li>
+        <li>Refunds are subject to our refund policy</li>
+      </ul>
+
+      <h2>15. Changes to Terms</h2>
+      <p>
+        We reserve the right to modify these terms at any time. Changes will be
+        effective immediately upon posting. Your continued use constitutes
+        acceptance of modified terms.
+      </p>
+
+      <h2>16. Governing Law</h2>
+      <p>
+        These terms are governed by and construed in accordance with applicable
+        law, and you irrevocably submit to the exclusive jurisdiction of the
+        courts in that location.
+      </p>
+
+      <h2>17. Severability</h2>
+      <p>
+        If any provision of these terms is found to be invalid or unenforceable,
+        the remaining provisions shall continue in full force and effect.
+      </p>
+
+      <h2>18. Contact Information</h2>
+      <p>For questions about these Terms of Service, please contact us:</p>
+      <ul>
+        <li><strong>Email:</strong> legal@contentguardian.app</li>
+        <li>
+          <strong>Support:</strong>
+          <a href="support.html">Visit our Support page</a>
+        </li>
+      </ul>
+
+      <div class="highlight">
+        <strong>Questions about our Terms?</strong> We're here to help. Reach
+        out to our team with any concerns or clarifications needed.
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        &copy; 2024 Content Guardian. Protect your store's intellectual
+        property.
+      </p>
+      <p>
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="tos.html">Terms of Service</a> •
+        <a href="support.html">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>

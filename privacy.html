@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - Content Guardian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: rgb(38, 73, 119);
+        --primary-light: rgb(70, 105, 150);
+        --primary-dark: rgb(25, 50, 85);
+        --secondary: rgb(76, 175, 80);
+        --secondary-light: rgb(129, 199, 132);
+        --accent: rgb(103, 58, 183);
+        --accent-light: rgb(171, 144, 226);
+        --text-primary: rgb(20, 20, 25);
+        --text-secondary: rgb(110, 115, 125);
+        --border: rgb(235, 238, 245);
+        --bg: rgb(255, 255, 255);
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--text-primary);
+        line-height: 1.8;
+      }
+
+      /* Navigation */
+      nav {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        padding: 1.5rem 3rem;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.85);
+        border-bottom: 1px solid var(--border);
+        z-index: 1000;
+      }
+
+      .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--primary);
+        letter-spacing: -0.5px;
+        text-decoration: none;
+      }
+
+      .logo:hover {
+        opacity: 0.8;
+      }
+
+      .back-link {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      .back-link:hover {
+        color: var(--primary-dark);
+      }
+
+      /* Main Content */
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 3rem;
+      }
+
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.4rem;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.5px;
+      }
+
+      .last-updated {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        color: var(--primary);
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
+        letter-spacing: -0.5px;
+      }
+
+      h3 {
+        font-size: 1.2rem;
+        color: var(--primary-dark);
+        margin-top: 1.5rem;
+        margin-bottom: 0.8rem;
+        font-weight: 600;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        color: var(--text-secondary);
+      }
+
+      ul,
+      ol {
+        margin-bottom: 1.5rem;
+        margin-left: 1.5rem;
+        color: var(--text-secondary);
+      }
+
+      li {
+        margin-bottom: 0.5rem;
+        line-height: 1.8;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      a:hover {
+        color: var(--primary-dark);
+      }
+
+      .highlight {
+        background: rgba(38, 73, 119, 0.05);
+        padding: 1.5rem;
+        border-left: 4px solid var(--secondary);
+        border-radius: 4px;
+        margin: 1.5rem 0;
+      }
+
+      /* Footer */
+      footer {
+        padding: 3rem;
+        background: var(--text-primary);
+        color: white;
+        text-align: center;
+        margin-top: 4rem;
+      }
+
+      footer p {
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        opacity: 0.8;
+        color: white;
+      }
+
+      footer a {
+        color: var(--secondary-light);
+        transition: color 0.3s ease;
+      }
+
+      footer a:hover {
+        color: var(--secondary);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        nav {
+          padding: 1rem 1.5rem;
+        }
+
+        .container {
+          padding: 2rem 1.5rem;
+        }
+
+        h1 {
+          font-size: 1.8rem;
+        }
+
+        h2 {
+          font-size: 1.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <div class="logo">
+          <img src="assets/images/cg-logo-03.jpg" alt="Content Guardian Logo" />
+        </div>
+        <a href="index.html" class="back-link">← Back to Home</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <div class="last-updated">Last updated: December 2024</div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        Content Guardian ("we," "us," "our," or "Company") is committed to
+        protecting your privacy. This Privacy Policy explains how we collect,
+        use, disclose, and safeguard your information when you use our Shopify
+        app extension.
+      </p>
+
+      <h2>2. Information We Collect</h2>
+      <h3>2.1 Information You Provide</h3>
+      <p>We collect information you voluntarily provide, including:</p>
+      <ul>
+        <li>Your Shopify store information and domain name</li>
+        <li>Contact information (email address, name)</li>
+        <li>App configuration settings and preferences</li>
+      </ul>
+
+      <h3>2.2 Automatically Collected Information</h3>
+      <p>When you use Content Guardian, we may automatically collect:</p>
+      <ul>
+        <li>Usage data and analytics (features used, frequency)</li>
+        <li>Device and browser information</li>
+        <li>IP address and general location data</li>
+        <li>App performance metrics</li>
+      </ul>
+
+      <h3>2.3 Information We Don't Collect</h3>
+      <p>Content Guardian does NOT:</p>
+      <ul>
+        <li>Collect or store your customer data</li>
+        <li>Collect or store your product information</li>
+        <li>Monitor or store visitor behavior on your store</li>
+        <li>Track personal information of your store visitors</li>
+      </ul>
+
+      <h2>3. How We Use Your Information</h2>
+      <p>We use the information we collect for the following purposes:</p>
+      <ul>
+        <li>To provide and maintain the Content Guardian app</li>
+        <li>To improve, optimize, and enhance our service</li>
+        <li>To send administrative and transactional communications</li>
+        <li>To respond to your inquiries and support requests</li>
+        <li>To monitor and analyze app usage and performance</li>
+        <li>To comply with legal obligations</li>
+        <li>To detect and prevent fraudulent activities</li>
+      </ul>
+
+      <h2>4. Information Sharing and Disclosure</h2>
+      <p>
+        We do not sell, trade, or rent your personal information. We may share
+        your information only in the following circumstances:
+      </p>
+      <ul>
+        <li>
+          <strong>Service Providers:</strong> With third-party vendors who
+          assist us in operating our app and conducting our business
+        </li>
+        <li>
+          <strong>Shopify:</strong> Information is processed through Shopify's
+          infrastructure and subject to Shopify's privacy practices
+        </li>
+        <li>
+          <strong>Legal Requirements:</strong> When required by law or to
+          protect our rights and safety
+        </li>
+        <li>
+          <strong>Business Transfer:</strong> In connection with a merger,
+          acquisition, or sale of assets
+        </li>
+      </ul>
+
+      <h2>5. Data Retention</h2>
+      <p>
+        We retain your information for as long as your account is active or as
+        needed to provide services. You can request deletion of your data at any
+        time by contacting us. After account deletion, we will retain data only
+        as required by law.
+      </p>
+
+      <h2>6. Data Security</h2>
+      <p>
+        We implement appropriate technical and organizational measures to
+        protect your personal information against unauthorized access,
+        alteration, disclosure, or destruction. However, no method of
+        transmission over the internet is 100% secure.
+      </p>
+
+      <h2>7. Your Privacy Rights</h2>
+      <p>Depending on your location, you may have the following rights:</p>
+      <ul>
+        <li>
+          <strong>Access:</strong> The right to access your personal information
+        </li>
+        <li>
+          <strong>Correction:</strong> The right to correct inaccurate data
+        </li>
+        <li>
+          <strong>Deletion:</strong> The right to request deletion of your data
+        </li>
+        <li>
+          <strong>Portability:</strong> The right to receive your data in a
+          portable format
+        </li>
+        <li>
+          <strong>Opt-out:</strong> The right to opt-out of certain data
+          processing
+        </li>
+      </ul>
+      <p>
+        To exercise any of these rights, please contact us at
+        privacy@contentguardian.app
+      </p>
+
+      <h2>8. GDPR and CCPA Compliance</h2>
+      <p>
+        For users in the EU (GDPR) or California (CCPA), we comply with
+        applicable privacy regulations. We process data based on legitimate
+        interests, contract necessity, and consent. You have the right to lodge
+        a complaint with your data protection authority.
+      </p>
+
+      <h2>9. Cookies and Tracking</h2>
+      <p>
+        Content Guardian does not use cookies or tracking technologies on your
+        store. The app operates through Shopify's app infrastructure and does
+        not set cookies for tracking or marketing purposes.
+      </p>
+
+      <h2>10. Third-Party Links</h2>
+      <p>
+        Our landing page may contain links to third-party websites. We are not
+        responsible for their privacy practices. We encourage you to review
+        their privacy policies before providing your information.
+      </p>
+
+      <h2>11. Children's Privacy</h2>
+      <p>
+        Content Guardian is not intended for users under the age of 18. We do
+        not knowingly collect personal information from children. If we learn
+        that we have collected information from a child under 18, we will delete
+        such information promptly.
+      </p>
+
+      <h2>12. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes
+        in our practices or for other operational, legal, or regulatory reasons.
+        We will notify you of significant changes by posting the updated policy
+        and updating the "Last updated" date. Your continued use of Content
+        Guardian constitutes your acceptance of the revised Privacy Policy.
+      </p>
+
+      <h2>13. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or our privacy
+        practices, please contact us:
+      </p>
+      <ul>
+        <li><strong>Email:</strong> privacy@contentguardian.app</li>
+        <li>
+          <strong>Support:</strong>
+          <a href="support.html">Visit our Support page</a>
+        </li>
+      </ul>
+
+      <div class="highlight">
+        <strong>Your privacy is important to us.</strong> If you have any
+        concerns about how we handle your data, please don't hesitate to reach
+        out.
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        &copy; 2026 Content Guardian. Protect your store's intellectual
+        property.
+      </p>
+      <p>
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="tos.html">Terms of Service</a> •
+        <a href="support.html">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>
